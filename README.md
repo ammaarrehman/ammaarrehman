@@ -33,6 +33,9 @@ I’m seeking Summer 2027 cybersecurity and cloud security internships, with int
 - **CompTIA Tech+** · August 2026
 - **Ready5 Verified Practitioner** · Cyber Ready Clinic, November 23, 2026
 
-**Course completions** · Anthropic AI Fluency and Claude developer courses.
+### Course completions
+
+- **[AI Cybersecurity and Governance](https://plus.columbia.edu/content/ai-cybersecurity-governance)** · Columbia Engineering Executive Education · Certificate of completion, December 2026
+- Anthropic AI Fluency and Claude developer courses.
 
 **Honors** · Academic achievement recognition, Howard Community College.
