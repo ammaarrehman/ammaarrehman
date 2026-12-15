@@ -1,14 +1,18 @@
 # Ammaar Rehman
 
-I’m an incoming student at the University of Maryland, College Park, Robert H. Smith School of Business, admitted for Spring 2027. I plan to earn a B.S. in Information Systems, with expected graduation in 2028. I'm finishing an A.A. in General Studies at Howard Community College, expected December 2026, with a 3.65 cumulative GPA.
+I’m an incoming B.S. in Information Systems student at the University of Maryland, Robert H. Smith School of Business, starting January 2027 with expected graduation in December 2028. My Howard Community College A.A. in General Studies conferral and final GPA are pending verification.
 
 I’m seeking Summer 2027 cybersecurity and cloud security internships, with interests in federal service, the intelligence community, and defense contracting. I’m also interested in technical student employment at UMD.
 
 [Portfolio](https://ammaarrehman.com/) · [LinkedIn](https://www.linkedin.com/in/ammaarrehman/) · [Email](mailto:ammaarrehmanf@gmail.com)
 
+## Undergraduate research
+
+**Incoming Undergraduate Researcher, University of Maryland** · College Park, Maryland · Expected January 2027. Selected December 11, 2026 for the Vertically Integrated Projects (VIP) [Open-Source Optimization Algorithms team](https://our.umd.edu/vip-teams/open-source-optimization-algorithms) under Dr. John Silberholz, Robert H. Smith School of Business, Decision, Operations & Information Technologies. The team focuses on open-source optimization algorithms, computational benchmarking, AI and machine learning, and software development.
+
 ## Featured work
 
-**[OathX](https://github.com/ammaarrehman/asset-security-dashboard)** is a React and TypeScript asset management project for small nonprofits to track devices and recorded security gaps. The [public v2.0.0 browser demo](https://ammaarrehman.github.io/asset-security-dashboard/demo/) uses fictional data and keeps changes in the browser. The local authenticated workspace uses Supabase Auth and PostgreSQL with row-level security for organization isolation. It supports Admin, Worker, and Viewer permissions and tracks device custody and handoffs. An unreleased local v2.1 prototype adds administrator review of IPv4 neighbor observations, duplicate prevention, and device registration. The broader local v2.1 suite passed 146 unit tests, 160 database assertions, and focused browser checks. [Original capstone](https://ammaarrehman.github.io/asset-security-dashboard/)
+**[OathX](https://github.com/ammaarrehman/asset-security-dashboard)** is a React and TypeScript asset management project for small nonprofits to track devices and recorded security gaps. The [public v2.0.0 browser demo](https://ammaarrehman.github.io/asset-security-dashboard/demo/) uses fictional data and keeps changes in the browser. The local authenticated workspace uses Supabase Auth and PostgreSQL with row-level security for organization isolation. It supports Admin, Worker, and Viewer permissions and tracks device custody and handoffs. An unreleased local v2.1 prototype adds administrator review of IPv4 neighbor observations, duplicate prevention, and device registration. The broader local v2.1 suite passed 146 unit tests, 160 database assertions, and focused browser checks. [Original capstone](https://ammaarrehman.github.io/asset-security-dashboard/). Cyber Ready Clinic recognized OathX for [Most Innovative Use of AI](https://www.cyberreadyclinic.com/practitioner1/capstones/oathx) in the Fall 2026 cohort.
 
 | Project | What I built and tested |
 | --- | --- |
@@ -22,10 +26,10 @@ I’m seeking Summer 2027 cybersecurity and cloud security internships, with int
 
 ## Experience
 
-- **Cyber Security Analyst Intern, Cyber Ready Clinic** · Sep–Nov 2026, completed. Contributed to mentor-led nonprofit readiness assessments using Discover5 and Ready5, with reference to NIST CSF and CIS Controls. Developed and presented the original Asset Security Dashboard capstone before expanding it into OathX.
-- **Cloud & AI Operations Intern, NextGen Consulting Inc.** · May 2025–present, as needed. Check AWS configurations, test services, triage and troubleshoot issues, and document next steps.
-- **Information Technology Operations Intern, NextGen Consulting Inc.** · Jun 2024–May 2025. Troubleshot account access and mobile apps, tested app functionality, and documented bugs and support procedures.
-- **Campus Operations Associate, Howard Community College Campus Store / Slingshot** · Aug 2024–present. Operate order, fulfillment, and inventory systems and troubleshoot issues for students and campus departments.
+- **Cybersecurity Analyst Intern, Cyber Ready Clinic** · Sep–Nov 2026, completed. Contributed to mentor-led nonprofit readiness assessments using Discover5 and Ready5, with reference to NIST CSF and CIS Controls. Developed and presented the original Asset Security Dashboard capstone before expanding it into OathX.
+- **Cloud & AI Operations Intern, NextGen Consulting Inc.** · May 2025–Sep 2026. Checked AWS configurations, tested services, triaged and troubleshot issues, and documented next steps.
+- **IT Operations Intern, NextGen Consulting Inc.** · Jun 2024–May 2025. Troubleshot account access and mobile apps, tested app functionality, and documented bugs and support procedures.
+- **Campus Associate, Slingshot** · Aug 2024–present. Operate order, fulfillment, and inventory systems and troubleshoot issues for students and campus departments.
 
 ## Certifications and credentials
 
@@ -35,7 +39,7 @@ I’m seeking Summer 2027 cybersecurity and cloud security internships, with int
 
 ### Course completions
 
-- **[AI Cybersecurity and Governance](https://plus.columbia.edu/content/ai-cybersecurity-governance)** · Columbia Engineering Executive Education · Certificate of completion, December 2026
+- **AI Cybersecurity and Governance** · Columbia Engineering Executive Education · Certificate of completion, December 2026. [Course overview](https://www.youtube.com/watch?v=FUDzyMV8ZN4)
 - Anthropic AI Fluency and Claude developer courses.
 
-**Honors** · Academic achievement recognition, Howard Community College.
+**Honors** · Academic achievement recognition, Howard Community College. Phi Theta Kappa Honor Society, Alpha Alpha Sigma Chapter.
