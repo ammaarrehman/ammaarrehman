@@ -20,7 +20,7 @@ I’m seeking Summer 2027 cybersecurity and cloud security internships, with int
 | [AWS Infrastructure Lab](https://github.com/ammaarrehman/homelab/tree/main/terraform-aws-static-site) | Provisioned a private S3 origin with Terraform, verified CloudFront HTTPS, and restricted origin access with OAC and a distribution-scoped bucket policy. Tore down the lab and documented how to recreate it. |
 | [Claude Intake Triage Assistant](https://github.com/ammaarrehman/claude-intake-triage) | Used the Claude API and Apps Script to turn free-text requests into records for staff review. One 15-case evaluation run yielded 15/15 correct primary categories and captured additional needs in 9/10 multi-need cases. |
 | [Hammerhead](https://github.com/ammaarrehman/hammerhead) | Released [v0.1.0](https://github.com/ammaarrehman/hammerhead/releases/tag/v0.1.0) of a read-only Go CLI for repository security and hygiene checks, with terminal and JSON reporting. |
-| [Trading Lab](https://github.com/ammaarrehman/trading-lab) | Nine preregistered strategy experiments with Python backtests and CI self-tests. All nine were rejected before live trading. |
+| [Trading Lab](https://github.com/ammaarrehman/trading-lab) | Nine preregistered strategy experiments with Python backtests and self-tests. All nine were rejected before live trading. |
 
 **Technical skills** · Linux, Docker, DNS/DNSSEC, VRRP, Tailscale, AWS (S3, CloudFront), Terraform, PostgreSQL RLS, React, TypeScript, Python, SQL, and automated testing.
 
